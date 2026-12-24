@@ -1,9 +1,7 @@
-![](https://64.media.tumblr.com/244dfa94baca2e0d35df5c54a8cced68/c21081c3aa498e71-f9/s1280x1920/214c7da1ece71f7065fc79e2292cd38e88bd9c0e.pnj)
+ㅤㅤHI my name is miché but you can also call me sonnet or feliciano. I'm a trans dude that loves hetalia yugotalia and the such drooling face. ultra fan of N. Italy and Bosnia. i'm argentinian and english is not my native language gomenasai
 
-ㅤㅤcall me miché or feli / feliciano. i use any pronouns. i liooove himaruya's works and i'm a big fan of kitayume webcomics or projects
+ㅤㅤI love hetalia, yugotalia, latinhetalia, scandinavia and the world, suramiguines, vocaloid, synthv & utau, kuroshitsuji, obey me shall we date, an evening wasted with tom lehrer & os-tan. never be afraid to talk to me about these fandoms
 
-ㅤㅤi very much like hetalia, kuroshitsuji, scandinavia and the world, chibisan date and visual novels along with otomes. i like talking about my interests a lot so expect to see me talking a lot about these topics
+ㅤㅤi am always looking to make new friends i love onteracting with new people i swear i'm nice and i make great puns. Also reading my strawpage or rentry info is recommended just in case
 
-ㅤㅤfeel free to ask for my discord if you want to be oomfs. c+h and boops encouraged. no dni i block freely. check info rentry recommended
-
-ㅤㅤfeed my [tamanotchi](https://tamanotchi.world/27461c) they're starving. also sign my atabook please it'ss very dead
+ㅤㅤPlease feed my [tamanotchi](https://tamanotchi.world/27461c) they're starving. feel free to send me gimmicks in sp or sign my atabook i love to get new messages ( ´ヮ` ) 
